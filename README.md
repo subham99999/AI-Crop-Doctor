@@ -1,3 +1,5 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/subham99999/ai-crop-doctor/blob/main/Run_AI_Crop_Doctor.ipynb)
+
 # AI Crop Doctor
 Leaf-disease detection with cheap cure advice in English, Hindi and Odia, for small Indian farmers.
 
